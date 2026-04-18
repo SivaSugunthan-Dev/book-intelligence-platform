@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+django_cache/
+chroma_db/
+*.env
+
+# Node
+node_modules/
+dist/
+
+# System
+.DS_Store
+Thumbs.db
