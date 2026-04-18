@@ -1,4 +1,4 @@
-<img width="1366" height="768" alt="Screenshot 3" src="https://github.com/user-attachments/assets/b1fd6dff-1229-4e37-8ecb-a335bd519592" /># 📚 Book Intelligence Platform
+# 📚 Book Intelligence Platform
 
 AI-powered full-stack web application that scrapes books, generates insights, and answers questions using RAG pipeline.
 
